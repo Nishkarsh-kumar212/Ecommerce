@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Quantity,Price,Payment_Method,City
+101,2026-01-01,Laptop,Electronics,2,50000,UPI,Jabalpur
+102,2026-01-02,Mouse,Electronics,5,500,Card,Delhi
+103,2026-01-03,T-Shirt,Fashion,3,800,Cash,Mumbai
+104,2026-01-04,Shoes,Fashion,2,2000,UPI,Pune
+105,2026-01-05,Mobile,Electronics,1,25000,Card,Delhi
+106,2026-01-06,Watch,Accessories,4,1500,UPI,Jabalpur
+107,2026-01-07,Headphones,Electronics,3,2000,Cash,Mumbai
+108,2026-01-08,Jeans,Fashion,2,1200,Card,Pune
+109,2026-01-09,Keyboard,Electronics,2,1500,UPI,Delhi
+110,2026-01-10,Bag,Accessories,3,1000,Cash,Jabalpur
