@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Sales Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script>
+    async function loadSummary() {
+        try {
+            const response = await fetch("/sales/summary");
+
+            if (!response.ok) {
+                throw new Error("Failed to load sales data");
+            }
+
+            const data = await response.json();
+
+            document.getElementById("revenue").textContent =
+                "₹" + data.total_revenue.toLocaleString("en-IN");
+
+            document.getElementById("orders").textContent =
+                data.total_orders;
+
+            document.getElementById("units").textContent =
+                data.total_units_sold;
+
+            document.getElementById("aov").textContent =
+                "₹" + data.average_order_value.toLocaleString("en-IN");
+
+        } catch (error) {
+            console.error("Error:", error);
+        }
+    }
+
+    loadSummary();
+</script>
+    <header>
+        <h1>Ecommerce Analytics</h1>
+        <p>Sales Performance Dashboard</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to your Dashboard</h2>
+            <p>Monitor your ecommerce business performance.</p>
+        </section>
+
+        <section class="summary">
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p id="revenue">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p id="orders">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Units Sold</h3>
+                <p id="units">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Order Value</h3>
+                <p id="aov">Loading...</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

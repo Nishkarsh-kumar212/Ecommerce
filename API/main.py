@@ -1,4 +1,4 @@
-
+from fastapi.staticfiles import StaticFiles
 from fastapi import FastAPI
 import pandas as pd
 
@@ -144,3 +144,8 @@ def daily_sales():
         "lowest_sales_day": str(daily_revenue.idxmin().date()),
         "lowest_daily_revenue": float(daily_revenue.min())
     }
+app.mount(
+    "/dashboard",
+    StaticFiles(directory="Frontend", html=True),
+    name="dashboard"
+)
