@@ -1,12 +1,12 @@
 import pandas as pd
 df = pd.read_csv('/Users/nishkarshkumar/Desktop/Ecommerce/Data/ecommerce_sales.csv')
-print(df)
+# print(df)
 print("="*100)
 # display the first 5 rows of the dataframe
-print(df.head())
+# print(df.head())
 print("="*100)
 # display the last 5 rows of the dataframe
-print(df.tail())
+# print(df.tail())
 print("="*100)
 # diplay the number of rows and columns in the dataframe
 print("Number of rows and columns:", df.shape)
